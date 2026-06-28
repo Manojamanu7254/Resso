@@ -1,0 +1,6 @@
+{
+  "name": "Offline Music Player",
+  "description": "A premium, fully featured offline music player mimicking Resso with a gorgeous full-screen player, synced scrolling lyrics, real file scanner, simulated Lockscreen, and fully functional 5-band Equalizer with Bass Boost.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

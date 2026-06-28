@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Offline Music Player</string>
+    <string name="title_activity_main">Offline Music Player</string>
+    <string name="package_name">com.resso.offlineplayer</string>
+    <string name="custom_url_scheme">com.resso.offlineplayer</string>
+</resources>
